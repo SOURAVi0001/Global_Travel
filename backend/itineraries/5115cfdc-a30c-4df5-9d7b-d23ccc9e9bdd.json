@@ -1,0 +1,126 @@
+[
+  {
+    "place_name": "Puri Beach",
+    "budget": "₹2000",
+    "description": "A serene beach with the iconic Jagannath Temple nearby.",
+    "image_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/61/Puri_Beach_Orissa_India.jpg/1280px-Puri_Beach_Orissa_India.jpg",
+    "itinerary": [
+      {
+        "day": "Day 1",
+        "plan": "Arrive in Puri, check into hotel, explore the beach and enjoy the sunset."
+      },
+      {
+        "day": "Day 2",
+        "plan": "Visit Jagannath Temple, explore Puri market, enjoy beach activities."
+      }
+    ]
+  },
+  {
+    "place_name": "Konark Sun Temple",
+    "budget": "₹1500",
+    "description": "A magnificent 13th-century Sun Temple, a UNESCO World Heritage Site.",
+    "image_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/11/Konark_Sun_Temple.jpg/1280px-Konark_Sun_Temple.jpg",
+    "itinerary": [
+      {
+        "day": "Day 1",
+        "plan": "Travel to Konark, explore the Sun Temple, enjoy the architecture and history."
+      }
+    ]
+  },
+  {
+    "place_name": "Chilika Lake",
+    "budget": "₹1000",
+    "description": "Asia's largest brackish water lagoon, ideal for birdwatching and boating.",
+    "image_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/16/Chilika_Lake.jpg/1280px-Chilika_Lake.jpg",
+    "itinerary": [
+      {
+        "day": "Day 1",
+        "plan": "Visit Chilika Lake, go for a boat ride, enjoy birdwatching, explore the local villages."
+      }
+    ]
+  },
+  {
+    "place_name": "Daringbadi",
+    "budget": "₹1000",
+    "description": "Known as the 'Kashmir of Odisha', a hill station offering scenic beauty.",
+    "image_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c7/Daringbadi%2C_Odisha.jpg/1280px-Daringbadi%2C_Odisha.jpg",
+    "itinerary": [
+      {
+        "day": "Day 1",
+        "plan": "Travel to Daringbadi, explore the hills, enjoy the cool climate, visit local viewpoints."
+      }
+    ]
+  },
+  {
+    "place_name": "Bhitarkanika National Park",
+    "budget": "₹1500",
+    "description": "A mangrove forest, home to various wildlife, including crocodiles and birds.",
+    "image_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7a/Bhitarkanika_National_Park.jpg/1280px-Bhitarkanika_National_Park.jpg",
+    "itinerary": [
+      {
+        "day": "Day 1",
+        "plan": "Travel to Bhitarkanika, take a boat safari, explore the mangrove forest, spot wildlife."
+      }
+    ]
+  },
+  {
+    "place_name": "Chandrabhaga Beach",
+    "budget": "₹500",
+    "description": "A secluded beach near Konark, known for its serene atmosphere.",
+    "image_url": "https://www.holidify.com/images/cmsuploads/featured/chandrabhaga-beach-puri.jpg",
+    "itinerary": [
+      {
+        "day": "Day 1",
+        "plan": "Visit Chandrabhaga beach, relax, enjoy the beach and sea."
+      }
+    ]
+  },
+  {
+    "place_name": "Astaranga Beach",
+    "budget": "₹500",
+    "description": "A less crowded beach known for its scenic beauty.",
+    "image_url": "https://www.holidify.com/images/cmsuploads/blog/travelogue/Astaranga_Beach_Odisha.jpg",
+    "itinerary": [
+      {
+        "day": "Day 1",
+        "plan": "Visit Astaranga Beach, enjoy the peaceful atmosphere, relax on the beach."
+      }
+    ]
+  },
+  {
+    "place_name": "Gopalpur Beach",
+    "budget": "₹750",
+    "description": "A popular beach town with a relaxed atmosphere.",
+    "image_url": "https://www.holidify.com/images/cmsuploads/blog/travelogue/Gopalpur-on-Sea-Odisha.jpg",
+    "itinerary": [
+      {
+        "day": "Day 1",
+        "plan": "Visit Gopalpur Beach, enjoy water sports, explore the beach, relax."
+      }
+    ]
+  },
+  {
+    "place_name": "Cuttack",
+    "budget": "₹750",
+    "description": "A historical city with various temples and historical sites.",
+    "image_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1f/Barabati_Fort_Cuttack.jpg/1280px-Barabati_Fort_Cuttack.jpg",
+    "itinerary": [
+      {
+        "day": "Day 1",
+        "plan": "Visit Cuttack, explore the Barabati Fort, explore local markets and enjoy street food."
+      }
+    ]
+  },
+  {
+    "place_name": "Rambha Beach",
+    "budget": "₹500",
+    "description": "A serene beach near Chilika Lake, known for its peaceful atmosphere.",
+    "image_url": "https://dynamic-media-cdn.tripadvisor.com/media/photo-o/1a/a7/d5/70/rambha-beach-orissa.jpg?w=1200&h=-1&s=1",
+    "itinerary": [
+      {
+        "day": "Day 1",
+        "plan": "Visit Rambha Beach, enjoy the calm beach and explore the area."
+      }
+    ]
+  }
+]
